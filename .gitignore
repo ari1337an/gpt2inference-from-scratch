@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CodeCrafters local tester
+.tools/
+test_codecrafters.sh
+codecrafters.yml
+
+# Model weights
+*.safetensors
+
+# Python
+.venv/
+__pycache__/
