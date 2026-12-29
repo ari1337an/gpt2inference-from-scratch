@@ -228,7 +228,7 @@ test_codecrafters.sh
 codecrafters.yml
 
 # Model weights
-*.safetensors
+models
 
 # Python
 .venv/
