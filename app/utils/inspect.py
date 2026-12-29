@@ -16,7 +16,7 @@ def inspect_model_safetensors(file_path):
     with open(file_path, "rb") as file:
         # reading the buffers of the .safetensors
         # headersize | n-bytes of json header | remaining data
-        header_size = struct.unpack("<Q", file.read(8))[0]
+        header_size = struct.unpack("<Q", file.read(8))[0] # little-endian uint64 : https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/safetensors/safetensors-format.svg
         n_bytes_of_json = json.loads(file.read(header_size).decode("utf-8"))
         for key in sorted(n_bytes_of_json.keys(),reverse=False):
             if key == "__metadata__":
