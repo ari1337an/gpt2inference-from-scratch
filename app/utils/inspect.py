@@ -21,7 +21,7 @@ def inspect_model_safetensors(file_path):
             if key == "__metadata__":
                 continue
 
-            cur_tensor = Tensor(file_path, False, key)
+            cur_tensor = Tensor(file, False, key)
 
             # Prepare the inspect data 
             results.append({
